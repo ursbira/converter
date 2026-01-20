@@ -1,0 +1,5 @@
+# Pacotes de análise de dados
+pandas
+
+# Pacote para manipulação de arquivos Excel
+openpyxl

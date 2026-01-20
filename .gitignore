@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# VSCode
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Ambientes de desenvolvimento
+.env
+
+# Arquivos de dados e testes
+*.xlsx
+*.xls
+*.csv
+*.bat
+
+# Pasta de dados de teste local
+bases/
+nova_tela/
+compilado/
+todo/
